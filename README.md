@@ -1,6 +1,4 @@
-# Ashley Toh
-
-Hello! I'm a NUS Data Science and Analytics graudate, and I focus on retrieval systems, RAG pipelines, multi-agent workflows, and ML/DL.
+Hello! I'm Ashley, a NUS Data Science and Analytics graduate, and I focus on retrieval systems, RAG pipelines, multi-agent workflows, and ML/DL.
 
 ## Current focus
 
