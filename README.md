@@ -1,11 +1,11 @@
-Hello! I'm Ashley, a NUS Data Science and Analytics graduate, and I focus on retrieval systems, RAG pipelines, multi-agent workflows, and ML/DL.
+Hello! I'm Ashley, a Machine Learning Engineer. I focus on retrieval systems, multi-agent workflows, LLMs and AI-generated image detection via vision transformers.
 
 ## Current focus
 
 - **Retrieval and RAG:** hybrid retrieval, reranking, citation constraints, abstention, evaluation sets, and source-grounded generation.
 - **Multi-agent systems:** LangGraph orchestration, specialist agents, tool routing, local LLM workflows, and cited synthesis.
 - **Machine learning:** customer segmentation, campaign analytics, model evaluation, and experiment packaging.
-- **Deep learning:** PyTorch language models, LSTM/Transformer comparisons, ablations, and generation quality checks.
+- **Deep learning:** PyTorch language models, LSTM/Transformer comparisons, vision transformers, finetuning, post-training.
 
 ## Selected work
 
